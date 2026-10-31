@@ -451,12 +451,7 @@ and a table of which cable plugs into which socket.
 - Added a note to pick the right option on listings that sell several values or pack sizes
 
 ### Parts list summary
-| Section | Items | Approx. AUD |
-|---|---|---|
-| Electronics | 13 | $131.50 |
-| Enclosure | 4 | $26.00 |
-| Power | 2 | $14.00 |
-| **Total** | **19** | **≈ $171.50** |
+<img width="840" height="857" alt="image" src="https://github.com/user-attachments/assets/4e3780aa-b269-4ba5-9553-dd783ad21c49" />
 
 ### Problems I solved
 - Lots of AliExpress listings sell many values on one page (e.g. polyfuses from 0.1 A to 3.5 A),
@@ -466,6 +461,7 @@ and a table of which cable plugs into which socket.
 - AliExpress links can change, so I added a note to search the exact part name if a link breaks
 
 ### Next steps
+- [ ] Submit and wait 
 - [ ] Order the parts and the PCB
 - [ ] Solder the add-on PCB and test each sensor with the ESPHome firmware
 - [ ] Print the enclosure and assemble
