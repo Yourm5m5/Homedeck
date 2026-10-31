@@ -91,42 +91,46 @@ Modelled in Fusion 360 as four 3D-printed parts:
 
 All parts from **AliExpress** except the custom PCB, which comes from **JLCPCB**. Prices are **approximate AUD** and change with sales, exchange rates and shipping, so check the listing before ordering. Many small parts only come in packs, so you'll have spares.
 
+## Bill of materials
+
+All parts are from **AliExpress** except the custom PCB, which comes from **JLCPCB**. Prices are **approximate AUD** and change with sales, exchange rates and shipping. Many small parts only come in packs, so you'll have spares. Where a listing has several options (value, size, pack size), pick the one in the **Part** column.
+
 ### Electronics
 
-| # | Part | Qty | Approx. AUD |
-|---|---|---|---|
-| 1 | Sunton ESP32-8048S070**C** (7" 800×480, ESP32-S3, capacitive touch) | 1 | $70.00 |
-| 2 | HLK-LD2410C 24 GHz mmWave presence sensor | 1 | $6.00 |
-| 3 | SHT40 temperature/humidity breakout module | 1 | $4.50 |
-| 4 | BH1750 (GY-302) light sensor module | 1 | $3.00 |
-| 5 | Passive piezo buzzer 12 mm (pack of 10) | 1 pack | $3.00 |
-| 6 | MMBT3904 NPN transistor, SOT-23 (pack of 100) | 1 pack | $2.50 |
-| 7 | USB-C 6-pin power-only socket (pack of 10) | 1 pack | $3.00 |
-| 8 | 2 A polyfuse, 1812 (pack of 20) | 1 pack | $3.00 |
-| 9 | SMAJ5.0CA TVS diode (pack of 50) | 1 pack | $3.00 |
-| 10 | 0805 resistor + capacitor sample kit | 1 kit | $8.00 |
-| 11 | 1.25 mm 4-pin connectors + pre-crimped cables | 1 set | $5.00 |
-| 12 | 2.54 mm female header strips | 1 pack | $2.50 |
-| 13 | Custom PCB, 5 pcs + shipping (**JLCPCB**) | 1 order | $18.00 |
-| | **Electronics subtotal** | | **$131.50** |
+| # | Part | Qty | Approx. AUD | Link |
+|---|---|---|---|---|
+| 1 | Sunton ESP32-8048S070**C** (7" 800×480, ESP32-S3, capacitive touch) | 1 | $70.00 | [AliExpress](https://www.aliexpress.com/item/1005011889097794.html) |
+| 2 | HLK-LD2410C 24 GHz mmWave presence sensor | 1 | $6.00 | [AliExpress](https://www.aliexpress.com/item/1005006213777827.html) |
+| 3 | SHT40 temperature/humidity breakout module | 1 | $4.50 | [AliExpress](https://www.aliexpress.com/item/1005003742319869.html) |
+| 4 | BH1750 (GY-302) light sensor module | 1 | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005007728391642.html) |
+| 5 | Passive piezo buzzer 12 mm (pack of 10) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005001668619619.html) |
+| 6 | MMBT3904 NPN transistor, SOT-23 (pack of 100) | 1 pack | $2.50 | [AliExpress](https://www.aliexpress.com/item/4000818157950.html) |
+| 7 | USB-C 6-pin power-only socket (pack of 10) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005005849343087.html) |
+| 8 | 2 A polyfuse, 1812 (pack of 20) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005004104283995.html) |
+| 9 | SMAJ5.0CA TVS diode (pack of 50) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/32729122390.html) |
+| 10 | 0805 resistor + capacitor sample kit | 1 kit | $8.00 | [Resistors](https://www.aliexpress.com/item/32577975862.html) · [Capacitors](https://www.aliexpress.com/item/1005002770949160.html) |
+| 11 | 1.25 mm 4-pin connectors + pre-crimped cables | 1 set | $5.00 | [AliExpress](https://www.aliexpress.com/item/1005005839849396.html) |
+| 12 | 2.54 mm female header strips | 1 pack | $2.50 | [AliExpress](https://www.aliexpress.com/item/32685728398.html) |
+| 13 | Custom PCB, 5 pcs + shipping (**JLCPCB**) | 1 order | $18.00 | [JLCPCB](https://jlcpcb.com) (upload the Gerbers in `pcb/gerbers`) |
+| | **Electronics subtotal** | | **$131.50** | |
 
 ### Enclosure
 
-| # | Part | Qty | Approx. AUD |
-|---|---|---|---|
-| 14 | PETG filament (~300 g of a 1 kg roll) | 1 | $8.00 |
-| 15 | M3 brass heat-set inserts (pack of 50) | 1 pack | $7.00 |
-| 16 | M3 screw assortment (M3×6, M3×16) | 1 kit | $8.00 |
-| 17 | Self-adhesive rubber feet | 1 pack | $3.00 |
-| | **Enclosure subtotal** | | **$26.00** |
+| # | Part | Qty | Approx. AUD | Link |
+|---|---|---|---|---|
+| 14 | PETG filament (~300 g of a 1 kg roll) | 1 | $8.00 | [AliExpress](https://www.aliexpress.com/item/1005004709472831.html) |
+| 15 | M3 brass heat-set inserts (pack of 50) | 1 pack | $7.00 | [AliExpress](https://www.aliexpress.com/item/1005004131258993.html) |
+| 16 | M3 screw assortment (M3×6, M3×16) | 1 kit | $8.00 | [AliExpress](https://www.aliexpress.com/item/1005003959415941.html) |
+| 17 | Self-adhesive rubber feet | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005003006024635.html) |
+| | **Enclosure subtotal** | | **$26.00** | |
 
 ### Power
 
-| # | Part | Qty | Approx. AUD |
-|---|---|---|---|
-| 18 | USB-C power supply, 5 V / 3 A | 1 | $10.00 |
-| 19 | USB-C cable, 1 m | 1 | $4.00 |
-| | **Power subtotal** | | **$14.00** |
+| # | Part | Qty | Approx. AUD | Link |
+|---|---|---|---|---|
+| 18 | USB-C power supply, 5 V / 3 A (AU plug) | 1 | $10.00 | [AliExpress](https://www.aliexpress.com/item/4000002681659.html) |
+| 19 | USB-C cable, 1 m | 1 | $4.00 | [AliExpress](https://www.aliexpress.com/item/1005009104941748.html) |
+| | **Power subtotal** | | **$14.00** | |
 
 ### Total
 
@@ -137,15 +141,7 @@ All parts from **AliExpress** except the custom PCB, which comes from **JLCPCB**
 | Power | $14.00 |
 | **Estimated total** | **≈ $171.50** |
 
----
-
-## Changes after review
-
-The first review asked for better firmware documentation and an exploded view. What changed:
-
-Firmware: commented every section of homedeck.yaml and wrote FIRMWARE.md, explaining each sensor (what it does, how it's read, how it's used) and how every LVGL element is wired to Home Assistant, with code snippets and diagrams
-Exploded view: built a full assembly in Fusion 360 with every component and screw, plus ASSEMBLY.md
-Design fix found along the way: the exploded view showed the radar and light sensor had nowhere to mount, so I added a sensor bay behind the top bezel (bezel 116 → 128 mm) and an SHT40 cradle with its own vents in the back shell
+> AliExpress listings change often. If a link stops working, search AliExpress for the exact part name in the table (e.g. "ESP32-8048S070C", "SMAJ5.0CA").
 
 ---
 
@@ -153,5 +149,5 @@ Design fix found along the way: the exploded view showed the radar and light sen
 
 - Sunton pinout info from [ESP3D](https://esp3d.io/esp3d-tft/version_1x/hardware/esp32-s3/sunton-70-8048/) and [Blakadder's templates](https://templates.blakadder.com/sunton_ESP32-8048S070.html)
 - Built with [KiCad](https://www.kicad.org/), [Fusion 360](https://www.autodesk.com/products/fusion-360), [ESPHome](https://esphome.io/) and [Home Assistant](https://www.home-assistant.io/)
-- AI assistance (Claude) was used for planning, guidance, diagrams and a reference enclosure model
+- AI assistance (Claude) was used for planning, guidance, diagrams and a reference enclosure model and code.
 
