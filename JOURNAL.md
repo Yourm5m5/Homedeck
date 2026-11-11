@@ -489,3 +489,35 @@ and a table of which cable plugs into which socket.
 - [ ] Order the PCB and parts
 
 *Note: AI (Claude) helped with the firmware, documentation and reference CAD files.*
+
+## Day 5 – 31/10/2026: HomeDeck parts list with buy links
+**Time spent:** ~ 1 hours
+
+### What I did
+- Added a **buy link for every part** in the README's bill of materials, so anyone can order
+  the exact parts to build HomeDeck
+- Found each part on **AliExpress** (all except the custom PCB, which is ordered from **JLCPCB**
+  using the Gerbers in `pcb/gerbers`)
+- Added a **Link** column to all three tables (Electronics, Enclosure, Power)
+- Picked listings that match the exact parts in my design:
+  - **Sunton ESP32-8048S070C**: the **C** version is the one with capacitive touch (GT911)
+  - **LD2410C**: the same radar module my PCB connector and firmware are set up for
+  - **SMAJ5.0CA**: bi-directional TVS for the 5 V USB-C input
+  - **1812 polyfuse**: the 2 A option
+- Added a note to pick the right option on listings that sell several values or pack sizes
+
+### Parts list summary
+<img width="840" height="857" alt="image" src="https://github.com/user-attachments/assets/4e3780aa-b269-4ba5-9553-dd783ad21c49" />
+
+### Problems I solved
+- Lots of AliExpress listings sell many values on one page (e.g. polyfuses from 0.1 A to 3.5 A),
+  so I wrote the exact value to choose in the Part column
+- Some parts only come in packs (buzzers, transistors, TVS diodes), so the cost is per pack
+  and there will be spares
+- AliExpress links can change, so I added a note to search the exact part name if a link breaks
+
+### Next steps
+- [ ] Submit and wait 
+- [ ] Order the parts and the PCB
+- [ ] Solder the add-on PCB and test each sensor with the ESPHome firmware
+- [ ] Print the enclosure and assemble
