@@ -1,11 +1,25 @@
-# HomePanel Journal
+# HomeDeck Journal
 
-A 7" wall-mounted Home Assistant touchscreen that shows my home at a glance and wakes when I walk up.
+A 7" Home Assistant desk touchscreen that shows my home at a glance and wakes when I walk up.
+
+**Total time: ~28 hours**
+
+| Day | Date | Session | What I worked on | Time |
+|---|---|---|---|---|
+| 1 | 11/10/2026 | 1 of 2 | Planning + parts list | ~2 h |
+| 1 | 11/10/2026 | 2 of 2 | Schematic + PCB | ~4 h |
+| 2 | 12/10/2026 | 1 of 3 | Enclosure setup + front bezel | ~3.5 h |
+| 2 | 12/10/2026 | 2 of 3 | Back shell + base | ~3.5 h |
+| 2 | 12/10/2026 | 3 of 3 | Bottom plate + assembly | ~3 h |
+| 3 | 13/10/2026 | 1 of 2 | Display + LVGL dashboard | ~3 h |
+| 3 | 13/10/2026 | 2 of 2 | Sensors + buzzer | ~2 h |
+| 4 | 18/10/2026 | 1 of 2 | Review fixes: firmware docs | ~4 h |
+| 4 | 18/10/2026 | 2 of 2 | Review fixes: exploded view | ~3 h |
 
 ---
 
-## Day 1 – 11 Oct 2026
-**Time spent:** ~6 hours
+## Day 1 – 11/10/2026 (session 1 of 2): Planning
+**Time spent:** ~2 hours
 
 ### What I did
 - Brainstormed project ideas for Hack Club Forge 
@@ -40,7 +54,12 @@ A 7" wall-mounted Home Assistant touchscreen that shows my home at a glance and 
 - [ ] Draw a block diagram of how everything connects
 - [ ] Start the schematic in KiCad
 
-### What I did after
+---
+
+## Day 1 – 11/10/2026 (session 2 of 2): Schematic + PCB
+**Time spent:** ~4 hours
+
+### What I did
 - Drew the full schematic in KiCad: USB-C power input with polyfuse + TVS protection,
   connectors to the Sunton board, SHT40/BH1750/LD2410C sensor sockets, buzzer driver
 - Assigned footprints (0805 passives, SOT-23 transistor, PicoBlade connectors)
@@ -63,8 +82,10 @@ A 7" wall-mounted Home Assistant touchscreen that shows my home at a glance and 
 - [ ] Design the enclosure
 - [ ] Start the ESPHome firmware
 
-## Day 2 – 12 Oct 2026: Enclosure CAD (Fusion 360)
-**Time spent:** 10 hours (All-nighter. I was bored)
+---
+
+## Day 2 – 12/10/2026 (session 1 of 3): Enclosure setup + front bezel
+**Time spent:** ~3.5 hours
 
 ### What I did
 - Designed the full HomeDeck desk-stand enclosure in Fusion 360
@@ -72,14 +93,34 @@ A 7" wall-mounted Home Assistant touchscreen that shows my home at a glance and 
   then modelled every part myself in Fusion
 - Set up **user parameters** for the screen size, so I can update everything
   once I measure the real Sunton board
-- Modelled 4 parts:
-  1. **Front bezel**: screen pocket with a 2 mm lip, 155 × 88 viewing window,
+- Planned 4 printed parts and modelled the first one:
+  - **Front bezel**: screen pocket with a 2 mm lip, 155 × 88 viewing window,
      26 × 6 sensor window for the light + mmWave sensors, M3 screw bosses
-  2. **Back shell**: vent slots so the SHT40 reads room air instead of screen heat,
-     cable exit at the bottom, counterbored screw holes
-  3. **Base**: 190 × 120 × 24 mm with a slot that holds the display at a **20° tilt**,
-     hollow underneath for the add-on PCB, cable tunnel, USB-C cutout at the back
-  4. **Bottom plate**: 4 standoffs for the add-on PCB, screws into the base, rubber-foot recesses
+
+### Next steps
+- [ ] Model the back shell and the base
+
+---
+
+## Day 2 – 12/10/2026 (session 2 of 3): Back shell + base
+**Time spent:** ~3.5 hours
+
+### What I did
+- **Back shell**: vent slots so the SHT40 reads room air instead of screen heat,
+  cable exit at the bottom, counterbored screw holes
+- **Base**: 190 × 120 × 24 mm with a slot that holds the display at a **20° tilt**,
+  hollow underneath for the add-on PCB, cable tunnel, USB-C cutout at the back
+
+### Next steps
+- [ ] Model the bottom plate and put the assembly together
+
+---
+
+## Day 2 – 12/10/2026 (session 3 of 3): Bottom plate + assembly
+**Time spent:** ~3 hours
+
+### What I did
+- **Bottom plate**: 4 standoffs for the add-on PCB, screws into the base, rubber-foot recesses
 - Put it all together in an assembly to check everything fits
 
 ### Decisions
@@ -92,9 +133,8 @@ A 7" wall-mounted Home Assistant touchscreen that shows my home at a glance and 
 | Parametric design | Real screen sizes are still unknown, so this makes changes quick |
 
 ### Problems / what I learned
-- [e.g. the tilted slot was tricky. Had to sketch on an angled plane]
-- [e.g. learned how to use Shell, Fillet and Joints in Fusion]
-- [anything that broke or you had to redo]
+- The tilted slot was tricky. Had to sketch on an angled plane
+- Learned how to use Shell, Fillet and Joints in Fusion
 
 ### Images
 <img width="919" height="752" alt="image" src="https://github.com/user-attachments/assets/5c7cca06-68ca-4e6c-9f07-6cdbe8f743c0" />
@@ -110,10 +150,12 @@ A 7" wall-mounted Home Assistant touchscreen that shows my home at a glance and 
 ### Next steps
 - [ ] Start the ESPHome firmware + dashboard UI - I will start the code once I have the PCB 
 
-## Day 3 – 13/10/2026: Firmware (ESPHome + LVGL)
-Time spent: ~5 hours
+---
 
-What I did
+## Day 3 – 13/10/2026 (session 1 of 2): Display + LVGL dashboard
+**Time spent:** ~3 hours
+
+### What I did
 - Wrote the HomeDeck firmware as one ESPHome YAML file
 - Set up the Sunton board's 7" RGB display (800x480) and GT911 touchscreen
 - Built 4 dashboard pages with LVGL and a nav bar at the bottom:
@@ -122,13 +164,23 @@ What I did
     and stay in sync with Home Assistant
   - Climate: drag a dial to set the air-con temperature
   - Media: now playing, prev / play-pause / next, volume slider
+
+### Next steps
+- [ ] Add the add-on PCB sensors and the buzzer
+
+---
+
+## Day 3 – 13/10/2026 (session 2 of 2): Sensors + buzzer
+**Time spent:** ~2 hours
+
+### What I did
 - Added my add-on PCB sensors:
   - SHT40: room temperature and humidity, sent to Home Assistant
   - BH1750: auto-brightness (dim at night, bright in daylight)
   - LD2410C: screen wakes when someone walks up, turns off 45 s after they leave
   - Buzzer: click on button presses, plus a "play_tone" action for doorbell alerts
 
-Decisions
+### Decisions
 - ESPHome instead of Arduino: it connects to Home Assistant natively and the
   LVGL UI can be written in YAML
 - Used the LD2410C's OUT pin (GPIO17) to wake the screen because it's instant;
@@ -136,7 +188,7 @@ Decisions
 - Turned off serial logging because the LD2410C uses UART0 (GPIO43/44), so
   updates happen over Wi-Fi (OTA) after the first flash
 
-Problems / what I learned
+### Problems / what I learned
 - The display needs exact RGB timing values (porches, pulse widths, pixel clock)
 - Learned how LVGL pages, styles and flex layouts work
 - Had to allow the device to perform Home Assistant actions before the buttons worked
@@ -144,13 +196,15 @@ Problems / what I learned
 <img width="891" height="951" alt="image" src="https://github.com/user-attachments/assets/1a22bd5d-e5cb-40cf-a8e2-63839750e590" />
 
 
-Still to test (once parts arrive)
+### Still to test (once parts arrive)
 - Display timings on the real board
 - LD2410C sensitivity and the 45 s sleep timer
 - Auto-brightness range
 
-## Day 4 – 18/10/2026: Review fixes: firmware docs + exploded view
-**Time spent:** ~7 hours
+---
+
+## Day 4 – 18/10/2026 (session 1 of 2): Review fixes: firmware docs
+**Time spent:** ~4 hours
 
 ### Reviewer feedback
 HomeDeck was sent back with two things to fix:
@@ -358,6 +412,9 @@ Home Assistant state ──▶ LVGL widget update (tile colour, dial, slider)
 
 ---
 
+## Day 4 – 18/10/2026 (session 2 of 2): Review fixes: exploded view
+**Time spent:** ~3 hours
+
 ### Part 2: Exploded view (Fusion 360)
 
 **What I did**
@@ -398,8 +455,7 @@ and a table of which cable plugs into which socket.
 **1. No CAD models for most components**
 - To make the exploded view I needed 3D models of every part inside HomeDeck,
   but most of them didn't have one available online
-- **Fix:** I measured each part [from the seller's drawings
-  and datasheets] and modeled simple versions myself in Fusion 360: the outline,
+- **Fix:** I measured each part from the seller's listing photos and dimensions, then modelled simple versions myself in Fusion 360: the outline,
   thickness, mounting holes and the important features (screen area on the
   display, sensor chip on the BH1750). I kept them accurate where it matters for
   fit: overall size, thickness, hole positions and connector locations.

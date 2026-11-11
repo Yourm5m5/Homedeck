@@ -1,0 +1,22 @@
+Item,Section,Part,Quantity,Approx cost (AUD),Supplier,Link,Notes
+1,Electronics,"Sunton ESP32-8048S070C (7in 800x480, ESP32-S3, capacitive touch)",1,70.00,AliExpress,https://www.aliexpress.com/item/1005011889097794.html,Must be the C (capacitive touch) version
+2,Electronics,HLK-LD2410C 24 GHz mmWave presence sensor,1,6.00,AliExpress,https://www.aliexpress.com/item/1005006213777827.html,
+3,Electronics,SHT40 temperature/humidity breakout module,1,4.50,AliExpress,https://www.aliexpress.com/item/1005003742319869.html,
+4,Electronics,BH1750 (GY-302) light sensor module,1,3.00,AliExpress,https://www.aliexpress.com/item/1005007728391642.html,
+5,Electronics,Passive piezo buzzer 12 mm (pack of 10),1,3.00,AliExpress,https://www.aliexpress.com/item/1005001668619619.html,Uses 1
+6,Electronics,MMBT3904 NPN transistor SOT-23 (pack of 100),1,2.50,AliExpress,https://www.aliexpress.com/item/4000818157950.html,Uses 1
+7,Electronics,USB-C 6-pin power-only socket (pack of 10),1,3.00,AliExpress,https://www.aliexpress.com/item/1005005849343087.html,Uses 1
+8,Electronics,2 A polyfuse 1812 (pack of 20),1,3.00,AliExpress,https://www.aliexpress.com/item/1005004104283995.html,Choose the 2A option
+9,Electronics,SMAJ5.0CA TVS diode (pack of 50),1,3.00,AliExpress,https://www.aliexpress.com/item/32729122390.html,Uses 1
+10,Electronics,0805 resistor sample book,1,4.00,AliExpress,https://www.aliexpress.com/item/32577975862.html,"5.1k CC resistors, transistor base resistor"
+11,Electronics,0805 capacitor sample book,1,4.00,AliExpress,https://www.aliexpress.com/item/1005002770949160.html,10uF + 100nF decoupling
+12,Electronics,1.25 mm 4-pin connectors + pre-crimped cables,1,5.00,AliExpress,https://www.aliexpress.com/item/1005005839849396.html,Choose 1.25 mm 4-pin
+13,Electronics,2.54 mm female header strips,1,2.50,AliExpress,https://www.aliexpress.com/item/32685728398.html,
+14,Electronics,"Custom add-on PCB, 5 pcs + shipping",1,18.00,JLCPCB,https://jlcpcb.com,Upload the Gerbers in pcb/gerbers
+15,Enclosure,PETG filament (~300 g of a 1 kg roll),1,8.00,AliExpress,https://www.aliexpress.com/item/1005004709472831.html,
+16,Enclosure,M3 brass heat-set inserts (pack of 50),1,7.00,AliExpress,https://www.aliexpress.com/item/1005004131258993.html,Uses 12
+17,Enclosure,"M3 screw assortment (M3x6, M3x16)",1,8.00,AliExpress,https://www.aliexpress.com/item/1005003959415941.html,
+18,Enclosure,Self-adhesive rubber feet,1,3.00,AliExpress,https://www.aliexpress.com/item/1005003006024635.html,
+19,Power,USB-C power supply 5 V / 3 A (AU plug),1,10.00,AliExpress,https://www.aliexpress.com/item/4000002681659.html,Choose the AU plug
+20,Power,USB-C cable 1 m,1,4.00,AliExpress,https://www.aliexpress.com/item/1005009104941748.html,
+,,TOTAL,,171.50,,,
