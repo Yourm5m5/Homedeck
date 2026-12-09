@@ -89,57 +89,53 @@ Modelled in Fusion 360 as four 3D-printed parts:
 
 ## Bill of materials
 
-All parts from **AliExpress** except the custom PCB, which comes from **JLCPCB**. Prices are **approximate AUD** and change with sales, exchange rates and shipping, so check the listing before ordering. Many small parts only come in packs, so you'll have spares.
-
-## Bill of materials
-
-All parts are from **AliExpress** except the custom PCB, which comes from **JLCPCB**. Prices are **approximate AUD** and change with sales, exchange rates and shipping. Many small parts only come in packs, so you'll have spares. Where a listing has several options (value, size, pack size), pick the one in the **Part** column.
+All parts are from **AliExpress** except the custom PCB, which comes from **JLCPCB**. Prices are **approximate AUD**, with USD worked out at 1 AUD = 0.658 USD (RBA rate, 7 Dec 2026), and change with sales, exchange rates and shipping. Many small parts only come in packs, so you'll have spares. Where a listing has several options (value, size, pack size), pick the one in the **Part** column.
 
 ### Electronics
 
-| # | Part | Qty | Approx. AUD | Link |
-|---|---|---|---|---|
-| 1 | Sunton ESP32-8048S070**C** (7" 800×480, ESP32-S3, capacitive touch) | 1 | $70.00 | [AliExpress](https://www.aliexpress.com/item/1005011889097794.html) |
-| 2 | HLK-LD2410C 24 GHz mmWave presence sensor | 1 | $6.00 | [AliExpress](https://www.aliexpress.com/item/1005006213777827.html) |
-| 3 | SHT40 temperature/humidity breakout module | 1 | $4.50 | [AliExpress](https://www.aliexpress.com/item/1005003742319869.html) |
-| 4 | BH1750 (GY-302) light sensor module | 1 | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005007728391642.html) |
-| 5 | Passive piezo buzzer 12 mm (pack of 10) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005001668619619.html) |
-| 6 | MMBT3904 NPN transistor, SOT-23 (pack of 100) | 1 pack | $2.50 | [AliExpress](https://www.aliexpress.com/item/4000818157950.html) |
-| 7 | USB-C 6-pin power-only socket (pack of 10) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005005849343087.html) |
-| 8 | 2 A polyfuse, 1812 (pack of 20) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005004104283995.html) |
-| 9 | SMAJ5.0CA TVS diode (pack of 50) | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/32729122390.html) |
-| 10 | 0805 resistor + capacitor sample kit | 1 kit | $8.00 | [Resistors](https://www.aliexpress.com/item/32577975862.html) · [Capacitors](https://www.aliexpress.com/item/1005002770949160.html) |
-| 11 | 1.25 mm 4-pin connectors + pre-crimped cables | 1 set | $5.00 | [AliExpress](https://www.aliexpress.com/item/1005005839849396.html) |
-| 12 | 2.54 mm female header strips | 1 pack | $2.50 | [AliExpress](https://www.aliexpress.com/item/32685728398.html) |
-| 13 | Custom PCB, 5 pcs + shipping (**JLCPCB**) | 1 order | $18.00 | [JLCPCB](https://jlcpcb.com) (upload the Gerbers in `pcb/gerbers`) |
-| | **Electronics subtotal** | | **$131.50** | |
+| # | Part | Qty | Approx. AUD | Approx. USD | Link |
+|---|---|---|---|---|---|
+| 1 | Sunton ESP32-8048S070**C** (7" 800×480, ESP32-S3, capacitive touch) | 1 | A$70.00 | US$46.05 | [AliExpress](https://www.aliexpress.com/item/1005011889097794.html) |
+| 2 | HLK-LD2410C 24 GHz mmWave presence sensor | 1 | A$6.00 | US$3.95 | [AliExpress](https://www.aliexpress.com/item/1005006213777827.html) |
+| 3 | SHT40 temperature/humidity breakout module | 1 | A$4.50 | US$2.96 | [AliExpress](https://www.aliexpress.com/item/1005003742319869.html) |
+| 4 | BH1750 (GY-302) light sensor module | 1 | A$3.00 | US$1.97 | [AliExpress](https://www.aliexpress.com/item/1005007728391642.html) |
+| 5 | Passive piezo buzzer 12 mm (pack of 10) | 1 pack | A$3.00 | US$1.97 | [AliExpress](https://www.aliexpress.com/item/1005001668619619.html) |
+| 6 | MMBT3904 NPN transistor, SOT-23 (pack of 100) | 1 pack | A$2.50 | US$1.64 | [AliExpress](https://www.aliexpress.com/item/4000818157950.html) |
+| 7 | USB-C 6-pin power-only socket (pack of 10) | 1 pack | A$3.00 | US$1.97 | [AliExpress](https://www.aliexpress.com/item/1005005849343087.html) |
+| 8 | 2 A polyfuse, 1812 (pack of 20) | 1 pack | A$3.00 | US$1.97 | [AliExpress](https://www.aliexpress.com/item/1005004104283995.html) |
+| 9 | SMAJ5.0CA TVS diode (pack of 50) | 1 pack | A$3.00 | US$1.97 | [AliExpress](https://www.aliexpress.com/item/32729122390.html) |
+| 10 | 0805 resistor + capacitor sample kit | 1 kit | A$8.00 | US$5.26 | [Resistors](https://www.aliexpress.com/item/32577975862.html) · [Capacitors](https://www.aliexpress.com/item/1005002770949160.html) |
+| 11 | 1.25 mm 4-pin connectors + pre-crimped cables | 1 set | A$5.00 | US$3.29 | [AliExpress](https://www.aliexpress.com/item/1005005839849396.html) |
+| 12 | 2.54 mm female header strips | 1 pack | A$2.50 | US$1.64 | [AliExpress](https://www.aliexpress.com/item/32685728398.html) |
+| 13 | Custom PCB, 5 pcs + shipping (**JLCPCB**) | 1 order | A$18.00 | US$11.84 | [JLCPCB](https://jlcpcb.com) (upload the Gerbers in `pcb/production`) |
+| | **Electronics subtotal** | | **A$131.50** | **US$86.50** | |
 
 ### Enclosure
 
-| # | Part | Qty | Approx. AUD | Link |
-|---|---|---|---|---|
-| 14 | PETG filament (~300 g of a 1 kg roll) | 1 | $8.00 | [AliExpress](https://www.aliexpress.com/item/1005004709472831.html) |
-| 15 | M3 brass heat-set inserts (pack of 50) | 1 pack | $7.00 | [AliExpress](https://www.aliexpress.com/item/1005004131258993.html) |
-| 16 | M3 screw assortment (M3×6, M3×16) | 1 kit | $8.00 | [AliExpress](https://www.aliexpress.com/item/1005003959415941.html) |
-| 17 | Self-adhesive rubber feet | 1 pack | $3.00 | [AliExpress](https://www.aliexpress.com/item/1005003006024635.html) |
-| | **Enclosure subtotal** | | **$26.00** | |
+| # | Part | Qty | Approx. AUD | Approx. USD | Link |
+|---|---|---|---|---|---|
+| 14 | PETG filament (~300 g of a 1 kg roll) | 1 | A$8.00 | US$5.26 | [AliExpress](https://www.aliexpress.com/item/1005004709472831.html) |
+| 15 | M3 brass heat-set inserts (pack of 50) | 1 pack | A$7.00 | US$4.60 | [AliExpress](https://www.aliexpress.com/item/1005004131258993.html) |
+| 16 | M3 screw assortment (M3×6, M3×16) | 1 kit | A$8.00 | US$5.26 | [AliExpress](https://www.aliexpress.com/item/1005003959415941.html) |
+| 17 | Self-adhesive rubber feet | 1 pack | A$3.00 | US$1.97 | [AliExpress](https://www.aliexpress.com/item/1005003006024635.html) |
+| | **Enclosure subtotal** | | **A$26.00** | **US$17.10** | |
 
 ### Power
 
-| # | Part | Qty | Approx. AUD | Link |
-|---|---|---|---|---|
-| 18 | USB-C power supply, 5 V / 3 A (AU plug) | 1 | $10.00 | [AliExpress](https://www.aliexpress.com/item/4000002681659.html) |
-| 19 | USB-C cable, 1 m | 1 | $4.00 | [AliExpress](https://www.aliexpress.com/item/1005009104941748.html) |
-| | **Power subtotal** | | **$14.00** | |
+| # | Part | Qty | Approx. AUD | Approx. USD | Link |
+|---|---|---|---|---|---|
+| 18 | USB-C power supply, 5 V / 3 A (AU plug) | 1 | A$10.00 | US$6.58 | [AliExpress](https://www.aliexpress.com/item/4000002681659.html) |
+| 19 | USB-C cable, 1 m | 1 | A$4.00 | US$2.63 | [AliExpress](https://www.aliexpress.com/item/1005009104941748.html) |
+| | **Power subtotal** | | **A$14.00** | **US$9.21** | |
 
 ### Total
 
-| | AUD |
-|---|---|
-| Electronics | $131.50 |
-| Enclosure | $26.00 |
-| Power | $14.00 |
-| **Estimated total** | **≈ $171.50** |
+| | AUD | USD |
+|---|---|---|
+| Electronics | A$131.50 | US$86.50 |
+| Enclosure | A$26.00 | US$17.10 |
+| Power | A$14.00 | US$9.21 |
+| **Estimated total** | **≈ A$171.50** | **≈ US$112.81** |
 
 > AliExpress listings change often. If a link stops working, search AliExpress for the exact part name in the table (e.g. "ESP32-8048S070C", "SMAJ5.0CA").
 
