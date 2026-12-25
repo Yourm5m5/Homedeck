@@ -76,13 +76,12 @@ The numbers below match the labels in the exploded view.
 
 | File | What |
 |---|---|
-| `homedeck_front_bezel / back_shell / base / bottom_plate .step/.stl` | Printable parts |
-| `homedeck_exploded_assembly.step` | Coloured exploded assembly (open in Fusion 360) |
-| `homedeck_assembled_assembly.step` | Coloured assembled model |
-| `images/homedeck-exploded.png` | Labelled exploded view |
-| `images/homedeck-exploded-rear.png` | Exploded view from behind |
-| `images/homedeck-assembled.png` | Assembled render |
-| `images/homedeck-drawing.png` | Dimensioned drawing |
-| `enclosure.py`, `exploded.py` | Parametric source (CadQuery). Edit the numbers at the top of `enclosure.py` and re-run |
+| `Step/homedeck_front_bezel / back_shell / base / bottom_plate .step` | Printable parts (STEP) |
+| `Stl/…stl` | The same parts, ready to slice |
+| `Step/homedeck_assembled_assembly.step` | Full assembly: every printed part, the Sunton display, sensors, screws and the **real add-on PCB** (KiCad export from `pcb/homedeck_pcb.step`) |
+| `Step/homedeck_exploded_assembly.step` | The same assembly, exploded |
+| `source/enclosure.py`, `source/exploded.py` | Parametric source (CadQuery). Edit the numbers at the top of `enclosure.py` and re-run |
+
+The bottom-plate standoffs sit on the PCB's real M3 holes (50 × 35.5 mm apart) and the USB-C opening in the base lines up with J1, which is 7.2 mm off-centre. The assembly has no overlapping parts apart from screws going into their inserts.
 
 > Display dimensions are placeholders until the real Sunton board is measured. Everything is parametric, so the exploded view and drawing update automatically.
